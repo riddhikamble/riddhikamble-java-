@@ -1,0 +1,13 @@
+public class LogicalOperators {
+    public static void main(String[] args) {
+
+        int a = 10;
+        int b = 20;
+
+        System.out.println("AND Operator: " + (a < b && b > a));
+
+        System.out.println("OR Operator: " + (a > b || b > a));
+
+        System.out.println("NOT Operator: " + !(a < b));
+    }
+}
